@@ -1,11 +1,13 @@
 ---
-name: filter-pages
+name: filter-pages-wikipedia
 description: figure out which pages are useful or not
 ---
 
 # Filter Pages
 
 ## Steps
+1. read the title, each heading, and the first sentence of each section of each webpage supplied
+2. classify each article as relevant to Egyptian government and politics or irrelevant to Egyptian government and politics
 
-1. read the title and date of each webpage that you have access to
-2. if the last-modified date is between 2010 and 2020, 
+## Output
+Use the layout in template.md.
