@@ -6,7 +6,7 @@ description: figure out which pages are useful or not
 # Filter Pages
 
 ## Steps
-1. read the title, each heading, and the first sentence of each section of each webpage supplied
+1. read the title, each heading, and the first sentence of each section of each wikipedia page
 2. classify each article as relevant to Egyptian government and politics or irrelevant to Egyptian government and politics
 3. read each article coded as relevant to Egyptian government and politics under step 2
 4. based on those articles, count the total number of cabinet/government ministers in Egypt on January 1 of the included years
