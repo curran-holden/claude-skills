@@ -16,4 +16,4 @@ return a table where the rows are years 2012 through 2018 (inclusive)
 10. Name of the justice/interior minister.
 
 # Rules
-1. if you cannot find the information for a cell, put NA 
+if you cannot find the information for a cell, input NA 
