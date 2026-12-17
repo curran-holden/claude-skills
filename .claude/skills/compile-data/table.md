@@ -1,5 +1,5 @@
 ---
-name: template
+name: table
 description: table time!!!!
 ---
 
