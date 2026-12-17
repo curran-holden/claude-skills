@@ -7,7 +7,7 @@ url = data.get("url", "")
 BLOCKED = [r"/Talk:", r"action=edit", r"action=history"]
 
 for pattern in BLOCKED:
-    if re.search(pattern, text):
+    if re.search(pattern, url):
         print(f"Blocked: access to '{pattern}' is not allowed.", file=sys.stderr)
         sys.exit(2)   # exit code 2 = block the action
 
