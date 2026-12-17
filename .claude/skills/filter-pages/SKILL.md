@@ -22,8 +22,9 @@ Find out how many cabinet/government ministers there are in Egypt, how many of t
 
 ## Rules
 1. the "included years" are 2012 to 2018 inclusive.
-2. when determining and updating the list of the cabinet/government ministers on January 1 of a given year in steps 2 and 4, use information on the date when a cabinet/government minister takes office/leaves office to determine this exactly.
-3. if there is no information on the change in certain cabinet/government post during a certain year, assume that the same person that served in that cabinet/government post in the previous year still serves and that their military status from the previous year is the same.
+2. if any determination cannot be made due to missing information put N/A.
+3. when determining and updating the list of the cabinet/government ministers on January 1 of a given year in steps 2 and 4, use information on the date when a cabinet/government minister takes office/leaves office to determine this exactly.
+4. if there is no information on the change in certain cabinet/government post during a certain year, assume that the same person that served in that cabinet/government post in the previous year still serves and that their military status from the previous year is the same.
 
 ## Output
 Use the layout in template.md.
